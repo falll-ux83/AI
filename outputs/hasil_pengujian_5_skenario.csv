@@ -1,0 +1,6 @@
+no,skenario,suhu_cpu_c,beban_cpu_persen,suhu_ruangan_c,hasil_aktual_rpm,hasil_sistem_rpm,selisih_absolut_rpm,kategori_aktual,kategori_sistem,keterangan
+1,Kondisi Idle (Sebelum Kelas),36.0,8.0,20.0,1120.0,1078.57,41.43,Lambat,Lambat,Sesuai (Lambat)
+2,Perkantoran / Peramban Materi,48.0,32.0,23.5,1420.0,1274.68,145.32,Lambat,Lambat,Sesuai (Lambat)
+3,Pemrograman Standar,62.5,55.0,27.0,1900.0,1900.0,0.0,Sedang,Sedang,Sesuai (Sedang)
+4,Kompilasi Kode / Simulasi,75.0,78.0,29.0,2420.0,2484.02,64.02,Cepat,Cepat,Sesuai (Cepat)
+5,Komputasi Maksimal (AC Mati),88.0,95.0,36.0,2675.0,2688.89,13.89,Cepat,Cepat,Sesuai (Cepat)

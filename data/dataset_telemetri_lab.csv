@@ -1,0 +1,16 @@
+no,nama_skenario,suhu_cpu_c,beban_cpu_persen,suhu_ruangan_c,target_rpm_aktual,kategori_target,deskripsi
+1,Kondisi Idle (Sebelum Kelas),36.0,8.0,20.0,1120.0,Lambat,"PC menyala tanpa aktivitas praktikum, ruang lab ber-AC sejuk."
+2,Perkantoran / Peramban Materi,48.0,32.0,23.5,1420.0,Lambat,"Mahasiswa membuka modul PDF, browser, dan pengolah dokumen."
+3,Pemrograman Standar,62.5,55.0,27.0,1900.0,Sedang,Praktikum PBO / Basis Data menggunakan IDE dan server lokal.
+4,Kompilasi Kode / Simulasi,75.0,78.0,29.0,2420.0,Cepat,"Kompilasi proyek besar, simulasi jaringan, atau rendering multimedia."
+5,Komputasi Maksimal (AC Mati),88.0,95.0,36.0,2675.0,Cepat,Beban penuh saat ruang lab penuh dan pendingin ruangan tidak aktif.
+6,Idle Ruang Hangat,40.0,10.0,28.0,1140.0,Lambat,Idle saat istirahat siang dengan AC dimatikan sebentar.
+7,Idle Ruang Panas,42.0,15.0,35.0,1900.0,Sedang,PC menyala pada ruang non-AC siang hari.
+8,Browsing & Video Pembelajaran,50.0,40.0,24.5,1650.0,Sedang,Streaming materi video praktikum HD.
+9,Debugging Aplikasi Web,58.0,50.0,25.0,1850.0,Sedang,Menjalankan editor kode + container ringan.
+10,Query Basis Data Menengah,60.0,62.0,31.0,2220.0,Cepat,Eksekusi query dan indeks tabel besar.
+11,Ujian Praktik Multitasking,68.0,72.0,28.0,2260.0,Cepat,IDE + browser + VM ringan dalam ruang hangat.
+12,Pelatihan Model AI Ringan,72.0,88.0,21.0,2150.0,Sedang,Beban CPU tinggi di ruangan ber-AC dingin.
+13,Kompilasi Paralel,78.0,82.0,32.0,2600.0,Cepat,Build proyek C++/Java multi-thread intensif.
+14,Stress Test Awal,82.0,90.0,30.0,2650.0,Cepat,Pengujian kestabilan perangkat keras laboratorium.
+15,Beban Puncak Ekstrem,95.0,98.0,38.0,2680.0,Cepat,Simulasi berat berkepanjangan pada suhu ruang tinggi.
